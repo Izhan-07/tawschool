@@ -1,0 +1,50 @@
+.facility-section {
+    background-color: var(--light-bg);
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.facility-item {
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.facility-img-wrapper {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.facility-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.facility-item:hover .facility-img-wrapper img {
+    transform: scale(1.1);
+}
+
+.facility-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: var(--white);
+    transition: var(--transition);
+}
+
+.facility-overlay h3 {
+    margin-bottom: 0;
+    font-size: 1.2rem;
+    color: var(--white);
+}
